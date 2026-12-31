@@ -14,13 +14,6 @@ SQL analysis of **149,116 coffee shop transactions** (January–June 2023) acros
 
 MySQL · Aggregate functions · GROUP BY · HAVING · CASE WHEN · Date & time functions
 
-## 📂 Files
-
-| File | Description |
-|---|---|
-| [`coffee_shop_analysis.sql`](coffee_shop_analysis.sql) | All queries |
-| [`Coffee_Shop_SQL_Analysis.pdf`](Coffee_Shop_SQL_Analysis.pdf) | Visual report |
-
 ## 🔍 Questions, Queries & Results
 
 Long results show only the first rows.
